@@ -1,3 +1,10 @@
+# [1.2.0](https://github.com/nucleuseru/react-native-ble-lite/compare/v1.1.0...v1.2.0) (2026-12-29)
+
+
+### Features
+
+* implement connectionless secure BLE advertising and scanning ([594f77f](https://github.com/nucleuseru/react-native-ble-lite/commit/594f77ff9344a87516a4a1caea2bd3b17e693e78))
+
 # Changelog
 
 All notable changes to this project will be documented in this file.
