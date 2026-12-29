@@ -1,3 +1,10 @@
+## [1.2.3](https://github.com/nucleuseru/react-native-ble-lite/compare/v1.2.2...v1.2.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* **ci:** use npm stage publish with semantic-release ([581b1e7](https://github.com/nucleuseru/react-native-ble-lite/commit/581b1e77a71ec17fdfce799369e6ef55101ecc0b))
+
 ## [1.2.2](https://github.com/nucleuseru/react-native-ble-lite/compare/v1.2.1...v1.2.2) (2026-12-29)
 
 
