@@ -1,3 +1,10 @@
+## [1.2.1](https://github.com/nucleuseru/react-native-ble-lite/compare/v1.2.0...v1.2.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* ignore auto-generated CHANGELOG.md in oxfmt ([fdce7fb](https://github.com/nucleuseru/react-native-ble-lite/commit/fdce7fbdd005920c80eb129353a34bc17d0cffe1))
+
 # [1.2.0](https://github.com/nucleuseru/react-native-ble-lite/compare/v1.1.0...v1.2.0) (2026-12-29)
 
 
