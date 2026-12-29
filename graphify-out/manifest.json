@@ -1,0 +1,272 @@
+{
+  ".github/workflows/ci.yml": {
+    "mtime": 1798509495.3904374,
+    "seen": 1798515027.776151,
+    "ast_hash": "710f34db78d25c5b754818b076584abb",
+    "semantic_hash": "710f34db78d25c5b754818b076584abb"
+  },
+  ".github/workflows/publish.yml": {
+    "mtime": 1798516092.8740506,
+    "seen": 1798516103.5297775,
+    "ast_hash": "2451e8ee7e5db61608a44a2516db5acc",
+    "semantic_hash": ""
+  },
+  ".oxfmtrc.json": {
+    "mtime": 1798515461.274231,
+    "seen": 1798515487.4719496,
+    "ast_hash": "d571ccb96d56e1181c3795b6d5ea4152",
+    "semantic_hash": ""
+  },
+  ".oxlintrc.json": {
+    "mtime": 1798510436.8832371,
+    "seen": 1798515027.77617,
+    "ast_hash": "99264cf68154ed6dad84f86d50685766",
+    "semantic_hash": "99264cf68154ed6dad84f86d50685766"
+  },
+  ".vscode/extensions.json": {
+    "mtime": 1798510430.345218,
+    "seen": 1798515027.7761724,
+    "ast_hash": "6f5e913e3860203cdc40c4ecdc35ad0c",
+    "semantic_hash": "6f5e913e3860203cdc40c4ecdc35ad0c"
+  },
+  ".vscode/settings.json": {
+    "mtime": 1798510419.5641868,
+    "seen": 1798515027.7761748,
+    "ast_hash": "4ec8074b02f573664b8fa19e7aff0456",
+    "semantic_hash": "4ec8074b02f573664b8fa19e7aff0456"
+  },
+  "android/build.gradle": {
+    "mtime": 1798509489.6614199,
+    "seen": 1798515027.7761774,
+    "ast_hash": "3fc0c9bc81a4c4e24710b2d0e930e527",
+    "semantic_hash": "3fc0c9bc81a4c4e24710b2d0e930e527"
+  },
+  "android/src/main/java/com/blelite/BleLiteModule.kt": {
+    "mtime": 1798513761.4720893,
+    "seen": 1798515027.7761824,
+    "ast_hash": "f6b779112494fbf0749ef4cbd0310b1d",
+    "semantic_hash": "f6b779112494fbf0749ef4cbd0310b1d"
+  },
+  "android/src/main/java/com/blelite/BleLitePackage.kt": {
+    "mtime": 1798509489.67642,
+    "seen": 1798515027.7761848,
+    "ast_hash": "d7a3bfb978f0658886dc982dc48067ec",
+    "semantic_hash": "d7a3bfb978f0658886dc982dc48067ec"
+  },
+  "commitlint.config.mjs": {
+    "mtime": 1798510427.8492107,
+    "seen": 1798515027.7761922,
+    "ast_hash": "954a34efb3618e4ce50fe351992b4ab4",
+    "semantic_hash": "954a34efb3618e4ce50fe351992b4ab4"
+  },
+  "ios/BleLite.h": {
+    "mtime": 1798513117.8331711,
+    "seen": 1798515027.7761943,
+    "ast_hash": "f935bb6f29472123518d155ffceefc90",
+    "semantic_hash": "f935bb6f29472123518d155ffceefc90"
+  },
+  "ios/BleLite.mm": {
+    "mtime": 1798513117.8431711,
+    "seen": 1798515027.7761967,
+    "ast_hash": "98c105cde192fff78bbb835e2d2dfe52",
+    "semantic_hash": "98c105cde192fff78bbb835e2d2dfe52"
+  },
+  "jest.config.ts": {
+    "mtime": 1798509495.3784373,
+    "seen": 1798515027.7762053,
+    "ast_hash": "249dd684021526b0a36960ecef4ab75d",
+    "semantic_hash": "249dd684021526b0a36960ecef4ab75d"
+  },
+  "lefthook.yml": {
+    "mtime": 1798510419.556187,
+    "seen": 1798515027.7762077,
+    "ast_hash": "6b70dd6007627e40fed5da60c30c5b0f",
+    "semantic_hash": "6b70dd6007627e40fed5da60c30c5b0f"
+  },
+  "package.json": {
+    "mtime": 1798516200.090625,
+    "seen": 1798516202.0894673,
+    "ast_hash": "8695673230af9b5f2b69ce97eb687fbd",
+    "semantic_hash": ""
+  },
+  "pnpm-workspace.yaml": {
+    "mtime": 1798509716.3171024,
+    "seen": 1798515027.7762117,
+    "ast_hash": "b772c34a619d25b180305ca6bea0e92d",
+    "semantic_hash": "b772c34a619d25b180305ca6bea0e92d"
+  },
+  "src/NativeBleLite.ts": {
+    "mtime": 1798512844.6993754,
+    "seen": 1798515027.7762144,
+    "ast_hash": "6f2e0fd3e0b44fd15c199b8a4851d059",
+    "semantic_hash": "6f2e0fd3e0b44fd15c199b8a4851d059"
+  },
+  "src/__mocks__/react-native.ts": {
+    "mtime": 1798513199.279419,
+    "seen": 1798515027.7762163,
+    "ast_hash": "de0e21b2b072833bb40693017ff0968e",
+    "semantic_hash": "de0e21b2b072833bb40693017ff0968e"
+  },
+  "src/__tests__/index.test.ts": {
+    "mtime": 1798513389.880987,
+    "seen": 1798515027.776221,
+    "ast_hash": "38f0798ca018877fa0f99c3a2f35a8f7",
+    "semantic_hash": "38f0798ca018877fa0f99c3a2f35a8f7"
+  },
+  "src/index.ts": {
+    "mtime": 1798512844.7373755,
+    "seen": 1798515027.7762272,
+    "ast_hash": "5607bf496130e398ba142fc02cc844d9",
+    "semantic_hash": "5607bf496130e398ba142fc02cc844d9"
+  },
+  "tsconfig.build.json": {
+    "mtime": 1798509481.1703942,
+    "seen": 1798515027.7762318,
+    "ast_hash": "6b483c4cc3211f6586352a56b62e11ec",
+    "semantic_hash": "6b483c4cc3211f6586352a56b62e11ec"
+  },
+  "tsconfig.json": {
+    "mtime": 1798509481.165394,
+    "seen": 1798515027.776234,
+    "ast_hash": "21d57f25c41d01cd756cadd559479912",
+    "semantic_hash": "21d57f25c41d01cd756cadd559479912"
+  },
+  ".agents/rules/turbomodule.md": {
+    "mtime": 1798509510.4044828,
+    "seen": 1798515027.776236,
+    "ast_hash": "cd5a9091b2b6b46d6f7e70cabe88065c",
+    "semantic_hash": "cd5a9091b2b6b46d6f7e70cabe88065c"
+  },
+  ".agents/skills/native-bridge-parity/SKILL.md": {
+    "mtime": 1798509510.427483,
+    "seen": 1798515027.7762384,
+    "ast_hash": "78512c28d86b7da6e814a3b674a5a2f3",
+    "semantic_hash": "78512c28d86b7da6e814a3b674a5a2f3"
+  },
+  ".agents/skills/testing-turbomodules/SKILL.md": {
+    "mtime": 1798509510.432483,
+    "seen": 1798515027.7762403,
+    "ast_hash": "4cdd11d82f75b50a2c485ad59dd6897c",
+    "semantic_hash": "4cdd11d82f75b50a2c485ad59dd6897c"
+  },
+  ".agents/skills/turbo-module-spec/SKILL.md": {
+    "mtime": 1798509510.423483,
+    "seen": 1798515027.7762427,
+    "ast_hash": "3a968f26ec4fa1af20f8ec91fdfe43ad",
+    "semantic_hash": "3a968f26ec4fa1af20f8ec91fdfe43ad"
+  },
+  ".agents/workflows/new-turbo-method.md": {
+    "mtime": 1798509510.413483,
+    "seen": 1798515027.7762446,
+    "ast_hash": "d7560e8050e1048daac647ace34ac55c",
+    "semantic_hash": "d7560e8050e1048daac647ace34ac55c"
+  },
+  ".agents/workflows/release.md": {
+    "mtime": 1798509510.418483,
+    "seen": 1798515027.776247,
+    "ast_hash": "13271d97d4e759126f09972c729b6a6f",
+    "semantic_hash": "13271d97d4e759126f09972c729b6a6f"
+  },
+  ".agents/workflows/verify.md": {
+    "mtime": 1798510419.629187,
+    "seen": 1798515027.7762492,
+    "ast_hash": "36741f99aedf4fa4d1048f6973dd3f80",
+    "semantic_hash": "36741f99aedf4fa4d1048f6973dd3f80"
+  },
+  "AGENTS.md": {
+    "mtime": 1798510419.599187,
+    "seen": 1798515027.7762513,
+    "ast_hash": "48f279fb49a3d55c7262dfc308b29507",
+    "semantic_hash": "48f279fb49a3d55c7262dfc308b29507"
+  },
+  "README.md": {
+    "mtime": 1798515196.606408,
+    "seen": 1798515247.2805016,
+    "ast_hash": "0e414da0d79470d5e55ffab2a72f704a",
+    "semantic_hash": ""
+  },
+  "android/src/main/java/com/blelite/BleLiteCrypto.kt": {
+    "mtime": 1798513010.881853,
+    "seen": 1798515027.77618,
+    "ast_hash": "42a08a953d947d520d02d5dabe846c7e",
+    "semantic_hash": "42a08a953d947d520d02d5dabe846c7e"
+  },
+  "android/src/main/java/com/blelite/BleLiteProtocol.kt": {
+    "mtime": 1798513701.0449078,
+    "seen": 1798515027.7761872,
+    "ast_hash": "18da39f524a2973e81d1d2a2d1b533da",
+    "semantic_hash": "18da39f524a2973e81d1d2a2d1b533da"
+  },
+  "android/src/main/java/com/blelite/BleLiteRadio.kt": {
+    "mtime": 1798513010.914853,
+    "seen": 1798515027.7761898,
+    "ast_hash": "227cf33fbe56d24b277557a313054339",
+    "semantic_hash": "227cf33fbe56d24b277557a313054339"
+  },
+  "ios/BleLiteCrypto.swift": {
+    "mtime": 1798513908.9655323,
+    "seen": 1798515027.7761986,
+    "ast_hash": "892748587ad374550b262d297075b967",
+    "semantic_hash": "892748587ad374550b262d297075b967"
+  },
+  "ios/BleLiteEngine.swift": {
+    "mtime": 1798513924.7285798,
+    "seen": 1798515027.7762008,
+    "ast_hash": "7316c435940ecebb3716c301c8ed68a3",
+    "semantic_hash": "7316c435940ecebb3716c301c8ed68a3"
+  },
+  "ios/BleLiteProtocol.swift": {
+    "mtime": 1798513199.2614188,
+    "seen": 1798515027.776203,
+    "ast_hash": "dba35c04afa0053af148d1cbb20ae4f2",
+    "semantic_hash": "dba35c04afa0053af148d1cbb20ae4f2"
+  },
+  "src/__tests__/encoding.test.ts": {
+    "mtime": 1798513309.5967503,
+    "seen": 1798515027.7762187,
+    "ast_hash": "8a7877fa5710425e0757c77421f979ac",
+    "semantic_hash": "8a7877fa5710425e0757c77421f979ac"
+  },
+  "src/__tests__/validation.test.ts": {
+    "mtime": 1798513326.0217993,
+    "seen": 1798515027.776223,
+    "ast_hash": "ae1d857ebfd56c64c22935368d12dead",
+    "semantic_hash": "ae1d857ebfd56c64c22935368d12dead"
+  },
+  "src/encoding.ts": {
+    "mtime": 1798513372.3299365,
+    "seen": 1798515027.776225,
+    "ast_hash": "8f4dd9a19e79aefb7b152c3fc7bb3a40",
+    "semantic_hash": "8f4dd9a19e79aefb7b152c3fc7bb3a40"
+  },
+  "src/validation.ts": {
+    "mtime": 1798513199.62042,
+    "seen": 1798515027.7762294,
+    "ast_hash": "7685754e6ef8c9b6fc881bc1b4236d86",
+    "semantic_hash": "7685754e6ef8c9b6fc881bc1b4236d86"
+  },
+  "CHANGELOG.md": {
+    "mtime": 1798516200.090625,
+    "seen": 1798516202.089521,
+    "ast_hash": "91378ecfa6b2d6cfb859d45992012591",
+    "semantic_hash": ""
+  },
+  "CONTRIBUTING.md": {
+    "mtime": 1798515183.494368,
+    "seen": 1798515247.2804985,
+    "ast_hash": "575e3f9ec1def8141e7c146dc574e84a",
+    "semantic_hash": ""
+  },
+  "SECURITY.md": {
+    "mtime": 1798515183.5063682,
+    "seen": 1798515247.2805035,
+    "ast_hash": "012e79ea39a8de6947223c347259a5ec",
+    "semantic_hash": ""
+  },
+  "pnpm-lock.yaml": {
+    "mtime": 1798510407.5201626,
+    "seen": 1798515247.2805057,
+    "ast_hash": "8f1adc8e9badd50ea533dcbe3b7967d6",
+    "semantic_hash": ""
+  }
+}
