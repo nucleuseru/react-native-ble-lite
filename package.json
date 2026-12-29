@@ -32,8 +32,17 @@
     "react-native-ble-lite.podspec",
     "LICENSE",
     "README.md",
+    "CHANGELOG.md",
     "!**/__tests__",
-    "!**/__mocks__"
+    "!**/__mocks__",
+    "!android/app",
+    "!android/build",
+    "!android/generated",
+    "!android/.gradle",
+    "!android/local.properties",
+    "!ios/build",
+    "!ios/generated",
+    "!ios/Pods"
   ],
   "main": "./lib/commonjs/index.js",
   "module": "./lib/module/index.js",

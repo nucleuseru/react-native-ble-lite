@@ -20,6 +20,7 @@ pnpm-debug.log*
 *.swo
 
 # Android
+android/app/
 android/build/
 android/generated/
 android/.gradle/

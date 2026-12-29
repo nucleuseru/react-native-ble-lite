@@ -1,0 +1,16 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Conventional Commits](https://www.conventionalcommits.org/), and releases are automated with [semantic-release](https://github.com/semantic-release/semantic-release).
+
+## [0.1.0] - 2026-12-29
+
+### Features
+
+- Initial React Native New Architecture TurboModule (`BleLite`) for connectionless, authenticated, encrypted BLE communication.
+- Cross-platform wire format using a 16-bit Discovery Service UUID and 128-bit Data Frame UUIDs.
+- Dual framing paths: single-frame fast path (AES-256-CTR + 64-bit HMAC-SHA256) and multi-frame chunked path (AES-256-GCM with bounded out-of-order reassembly).
+- Native cryptography implementations in Kotlin (`javax.crypto`) and Swift (`CryptoKit` / `CommonCrypto`) with HKDF-SHA256 key derivation and key zeroization.
+- Per-sender RFC 6479 64-bit sliding anti-replay windows, raw frame deduplication, and self-frame suppression.
+- Hermes-safe Base64 and UTF-8 encoding utilities, strict TypeScript validation, and 100% unit test coverage.
