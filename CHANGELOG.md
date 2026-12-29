@@ -1,3 +1,10 @@
+## [1.2.2](https://github.com/nucleuseru/react-native-ble-lite/compare/v1.2.1...v1.2.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* **ci:** upgrade npm to latest for OIDC trusted publishing ([e18445b](https://github.com/nucleuseru/react-native-ble-lite/commit/e18445bf3fda9f12eec63443b2c001bc20626aed))
+
 ## [1.2.1](https://github.com/nucleuseru/react-native-ble-lite/compare/v1.2.0...v1.2.1) (2026-12-29)
 
 
