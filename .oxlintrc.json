@@ -1,0 +1,95 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "oxc", "unicorn", "import", "jest"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "pedantic": "error",
+    "perf": "error",
+    "style": "error"
+  },
+  "options": {
+    "typeAware": true,
+    "denyWarnings": true
+  },
+  "ignorePatterns": [
+    "lib/**",
+    "node_modules/**",
+    "coverage/**",
+    "android/build/**",
+    "android/generated/**",
+    "ios/build/**",
+    "ios/generated/**",
+    ".agents/**",
+    "graphify-out/**"
+  ],
+  "rules": {
+    "no-console": "error",
+    "no-debugger": "error",
+    "eqeqeq": "error",
+    "import/no-default-export": "off",
+    "import/no-named-export": "off",
+    "import/exports-last": "off",
+    "import/group-exports": "off",
+    "import/consistent-type-specifier-style": "off",
+    "one-var": "off",
+    "typescript/consistent-type-imports": [
+      "error",
+      {
+        "prefer": "type-imports",
+        "fixStyle": "inline-type-imports"
+      }
+    ],
+    "typescript/no-explicit-any": "error",
+    "typescript/explicit-function-return-type": "error",
+    "typescript/no-non-null-assertion": "error",
+    "typescript/no-floating-promises": "error",
+    "typescript/no-misused-promises": "error",
+    "typescript/await-thenable": "error",
+    "unicorn/filename-case": "off",
+    "unicorn/no-null": "off",
+    "capitalized-comments": "off",
+    "sort-keys": "off",
+    "sort-imports": "off",
+    "func-style": "off",
+    "id-length": "off",
+    "no-ternary": "off",
+    "no-undefined": "off"
+  },
+  "overrides": [
+    {
+      "files": ["src/Native*.ts"],
+      "rules": {
+        "typescript/method-signature-style": "off"
+      }
+    },
+    {
+      "files": ["src/__tests__/**/*.ts", "src/__mocks__/**/*.ts"],
+      "rules": {
+        "typescript/no-explicit-any": "off",
+        "typescript/explicit-function-return-type": "off",
+        "typescript/no-unsafe-assignment": "off",
+        "typescript/no-unsafe-member-access": "off",
+        "typescript/no-unsafe-call": "off",
+        "typescript/no-unsafe-return": "off",
+        "jest/prefer-expect-assertions": "off",
+        "jest/prefer-importing-jest-globals": "off",
+        "jest/no-mocks-import": "off",
+        "jest/padding-around-all": "off",
+        "jest/padding-around-expect-groups": "off",
+        "jest/prefer-ending-with-an-expect": "off",
+        "no-magic-numbers": "off",
+        "jest/require-top-level-describe": "error",
+        "jest/no-disabled-tests": "error",
+        "jest/no-focused-tests": "error",
+        "import/no-unassigned-import": "off"
+      }
+    },
+    {
+      "files": ["jest.config.ts", "*.config.mjs"],
+      "rules": {
+        "typescript/explicit-function-return-type": "off"
+      }
+    }
+  ]
+}

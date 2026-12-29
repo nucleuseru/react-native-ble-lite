@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "outDir": "lib/typescript",
+    "types": []
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "lib", "coverage", "src/__tests__", "src/__mocks__"]
+}
