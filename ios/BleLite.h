@@ -1,5 +1,5 @@
 #import <BleLiteSpec/BleLiteSpec.h>
 
-@interface BleLite : NSObject <NativeBleLiteSpec>
+@interface BleLite : NativeBleLiteSpecBase <NativeBleLiteSpec>
 
 @end
